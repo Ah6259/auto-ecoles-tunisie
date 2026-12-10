@@ -29,6 +29,7 @@
   "metiers": [
     {
       "id": "auto-ecole",
+      "noms": "auto[ -]?[ée]cole|driving school|مدرسة.{0,15}سياقة|تعليم.{0,5}السياقة",
       "osm": [
         "amenity=driving_school"
       ],
