@@ -2,6 +2,38 @@
  "source": "OpenStreetMap (ODbL)",
  "fiches": [
   {
+   "id": "osm-n3856850591",
+   "source": "osm",
+   "metier": "auto-ecole",
+   "nom": "auto école",
+   "nom_ar": null,
+   "gouvernorat": "ariana",
+   "ville": "التضامن",
+   "adresse": "(106) شارع الطيب المهيري",
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.837834,
+   "lon": 10.097084,
+   "osm": "https://www.openstreetmap.org/node/3856850591"
+  },
+  {
+   "id": "osm-n3969467015",
+   "source": "osm",
+   "metier": "auto-ecole",
+   "nom": "auto école",
+   "nom_ar": null,
+   "gouvernorat": "ariana",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.831613,
+   "lon": 10.106502,
+   "osm": "https://www.openstreetmap.org/node/3969467015"
+  },
+  {
    "id": "osm-n5287343727",
    "source": "osm",
    "metier": "auto-ecole",
@@ -48,6 +80,22 @@
    "lat": 36.86074,
    "lon": 10.192164,
    "osm": "https://www.openstreetmap.org/node/8998887293"
+  },
+  {
+   "id": "osm-n4394930522",
+   "source": "osm",
+   "metier": "auto-ecole",
+   "nom": "Auto école eldhia",
+   "nom_ar": null,
+   "gouvernorat": "ben-arous",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 36.739582,
+   "lon": 10.239647,
+   "osm": "https://www.openstreetmap.org/node/4394930522"
   },
   {
    "id": "osm-n5298206143",
@@ -176,6 +224,38 @@
    "lat": 33.98278,
    "lon": 9.975054,
    "osm": "https://www.openstreetmap.org/node/1898074818"
+  },
+  {
+   "id": "osm-n4972401427",
+   "source": "osm",
+   "metier": "auto-ecole",
+   "nom": "Auto École Saber Hannachi",
+   "nom_ar": "مدرسى تعليم السياقة صابر حناشي",
+   "gouvernorat": "gafsa",
+   "ville": null,
+   "adresse": "abou elkacem echabbi",
+   "tel": "28817059",
+   "site": "http://www.facebook.com/saber.hannachi",
+   "horaires": null,
+   "lat": 34.417231,
+   "lon": 8.792425,
+   "osm": "https://www.openstreetmap.org/node/4972401427"
+  },
+  {
+   "id": "osm-n4972592523",
+   "source": "osm",
+   "metier": "auto-ecole",
+   "nom": "Auto école Saber Hannachi",
+   "nom_ar": "مدرسة تعليم السياقة صابر حناشي",
+   "gouvernorat": "gafsa",
+   "ville": null,
+   "adresse": "Abou alkacem achabbi",
+   "tel": "28817059",
+   "site": "http://www.facebook.com/saber.hannachi",
+   "horaires": null,
+   "lat": 34.417204,
+   "lon": 8.792407,
+   "osm": "https://www.openstreetmap.org/node/4972592523"
   },
   {
    "id": "osm-n6317090196",
@@ -784,6 +864,22 @@
    "lat": 36.775291,
    "lon": 10.11455,
    "osm": "https://www.openstreetmap.org/node/11131981150"
+  },
+  {
+   "id": "osm-n4691963101",
+   "source": "osm",
+   "metier": "auto-ecole",
+   "nom": "مدرسة الرضاء لتعليم السياقة",
+   "nom_ar": "مدرسة الرضاء لتعليم السياقة",
+   "gouvernorat": "zaghouan",
+   "ville": null,
+   "adresse": null,
+   "tel": "52493894",
+   "site": null,
+   "horaires": null,
+   "lat": 36.351888,
+   "lon": 10.208706,
+   "osm": "https://www.openstreetmap.org/node/4691963101"
   }
  ]
 }
