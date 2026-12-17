@@ -21,6 +21,20 @@
     "fr": "Annuaire gratuit des auto-écoles en Tunisie : adresse, téléphone, WhatsApp et itinéraire, gouvernorat par gouvernorat. Sans inscription.",
     "ar": "دليل مجاني لمدارس تعليم السياقة في تونس: العنوان والهاتف وواتساب والطريق، ولاية بولاية. دون تسجيل."
   },
+  "titre_court": {
+    "fr": [
+      "Trouver une auto-école en Tunisie,",
+      "par gouvernorat"
+    ],
+    "ar": [
+      "ابحث عن مدرسة سياقة في تونس،",
+      "حسب الولاية"
+    ]
+  },
+  "intro_courte": {
+    "fr": "Annuaire gratuit des auto-écoles : adresse, téléphone, WhatsApp et itinéraire",
+    "ar": "دليل مجاني لمدارس تعليم السياقة: العنوان والهاتف وواتساب والطريق"
+  },
   "description": "Annuaire gratuit des auto-écoles en Tunisie par gouvernorat : adresse, téléphone, WhatsApp, itinéraire. En français et en arabe.",
   "couleur": "#1F5FA8",
   "couleur_fonce": "#163F78",
