@@ -272,7 +272,8 @@
    "horaires": null,
    "lat": 35.167145,
    "lon": 8.839496,
-   "osm": "https://www.openstreetmap.org/node/6317090196"
+   "osm": "https://www.openstreetmap.org/node/6317090196",
+   "etiq": "shop=car"
   },
   {
    "id": "osm-n6095469013",
@@ -305,6 +306,22 @@
    "lat": 35.160912,
    "lon": 8.832749,
    "osm": "https://www.openstreetmap.org/node/9831547195"
+  },
+  {
+   "id": "osm-w352892607",
+   "source": "osm",
+   "metier": "auto-ecole",
+   "nom": "Auto école Med Fadhel Chaoued",
+   "nom_ar": null,
+   "gouvernorat": "kebili",
+   "ville": null,
+   "adresse": null,
+   "tel": null,
+   "site": null,
+   "horaires": null,
+   "lat": 33.704603,
+   "lon": 8.970976,
+   "osm": "https://www.openstreetmap.org/way/352892607"
   },
   {
    "id": "osm-n5228258822",
@@ -880,7 +897,8 @@
    "horaires": null,
    "lat": 36.351888,
    "lon": 10.208706,
-   "osm": "https://www.openstreetmap.org/node/4691963101"
+   "osm": "https://www.openstreetmap.org/node/4691963101",
+   "etiq": "shop=car_repair"
   }
  ]
 }
