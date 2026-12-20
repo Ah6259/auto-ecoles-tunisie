@@ -90,11 +90,11 @@
       "vedette": true
     },
     {
-      "fr": "Vignette, visite technique, assurance : vos rappels",
-      "ar": "معلوم الجولان، الفحص الفني، التأمين: تذكيراتك",
+      "fr": "Rappels pour votre voiture",
+      "ar": "تذكيرات لسيارتك",
       "url": "https://voiture.clicvia.com/",
-      "desc_fr": "Toutes les échéances de votre voiture, gratuitement",
-      "desc_ar": "كل مواعيد سيارتك، مجانًا",
+      "desc_fr": "Vignette, visite technique, assurance",
+      "desc_ar": "معلوم الجولان، الفحص الفني، التأمين",
       "logo": "assets/liens/ma-voiture.svg",
       "vedette": true
     },
@@ -102,8 +102,8 @@
       "fr": "Examen blanc gratuit (30 questions)",
       "ar": "امتحان تجريبي مجاني (30 سؤالًا)",
       "url": "https://code.clicvia.com/examen/",
-      "desc_fr": "Comme le jour de l'examen, avec chronomètre",
-      "desc_ar": "كما في يوم الامتحان، مع عدّاد الوقت"
+      "desc_fr": "Chronométré, comme le jour J",
+      "desc_ar": "بعدّاد الوقت، كما في اليوم الحقيقي"
     },
     {
       "fr": "Les panneaux de signalisation expliqués",
