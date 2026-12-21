@@ -1,0 +1,38 @@
+{
+ "fiches": [
+  {
+   "id": "web-gafsa-al-emtiez",
+   "source": "web",
+   "metier": "auto-ecole",
+   "nom": "Auto Ecole Al Emtiez",
+   "nom_ar": null,
+   "gouvernorat": "gafsa",
+   "ville": "Gafsa",
+   "adresse": null,
+   "tel": "26269555",
+   "site": null,
+   "horaires": null,
+   "lat": null,
+   "lon": null,
+   "source_url": "https://www.facebook.com/AutoEcoleAlEmtiez/",
+   "releve": "06/10/2026"
+  },
+  {
+   "id": "gmaps-auto-ecole-tunis-driving-school-nizar-zghal",
+   "source": "web",
+   "metier": "auto-ecole",
+   "nom": "Driving School Nizar Zghal",
+   "nom_ar": null,
+   "gouvernorat": "tunis",
+   "ville": "Tunisia",
+   "adresse": "Rue taher kammoun, Sfax, Tunisia",
+   "tel": "20239023",
+   "site": null,
+   "horaires": null,
+   "lat": 34.735607,
+   "lon": 10.755291,
+   "source_url": "https://www.google.com/maps/place/?q=place_id:ChIJjXD_hCotABMRAI6hNrcRnuY",
+   "releve": "2026-12-21"
+  }
+ ]
+}
